@@ -1,0 +1,19 @@
+{
+  "cas": [
+    {
+      "octet": "90",
+      "adresse": "48",
+      "sens": "écriture"
+    },
+    {
+      "octet": "91",
+      "adresse": "48",
+      "sens": "lecture"
+    },
+    {
+      "octet": "D0",
+      "adresse": "68",
+      "sens": "écriture"
+    }
+  ]
+}
